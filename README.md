@@ -266,7 +266,7 @@ The NVIDIA drivers still load correctly - they just load later in the boot proce
 ## Tested On
 
 - Omarchy Linux with Limine bootloader
-- NVIDIA GTX 1650
+- NVIDIA GTX 1650 / RTX 2080TI
 - NVIDIA driver version 590.48.01
 - Encrypted Btrfs root with swapfile
 
